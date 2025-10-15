@@ -1,0 +1,78 @@
+# Git分析器环境变量配置示例
+# 复制此文件为 .env 并填入实际值
+
+# ===================
+# AI模型配置
+# ===================
+
+# OpenAI API配置
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_BASE_URL=https://api.openai.com/v1
+OPENAI_MAX_TOKENS=2000
+OPENAI_TEMPERATURE=0.3
+
+# 其他AI服务配置（预留）
+CLAUDE_API_KEY=your_claude_api_key_here
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# AI分析总开关
+AI_ANALYSIS_ENABLED=true
+AI_TIMEOUT=30
+AI_RETRY_COUNT=3
+
+# ===================
+# 分析配置
+# ===================
+
+# 每次请求最大提交数量
+MAX_COMMITS_PER_REQUEST=10
+
+# 最大代码差异大小（字符数）
+MAX_DIFF_SIZE=50000
+
+# 是否启用缓存
+ENABLE_CACHE=true
+CACHE_EXPIRE_HOURS=24
+
+# ===================
+# 数据库配置
+# ===================
+
+# 是否启用历史记录存储
+ENABLE_HISTORY=true
+
+# 自动清理多少天前的记录
+CLEANUP_DAYS=30
+
+# ===================
+# Django配置
+# ===================
+
+# 调试模式（生产环境请设置为false）
+DEBUG=true
+
+# 允许的主机（生产环境请设置实际域名）
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# 数据库配置（如需使用PostgreSQL等）
+# DATABASE_URL=postgresql://user:password@localhost:5432/git_analyzer
+
+# ===================
+# 安全配置
+# ===================
+
+# Django密钥（生产环境请使用随机生成的密钥）
+SECRET_KEY=your-secret-key-here
+
+# ===================
+# 日志配置
+# ===================
+
+# 日志级别
+LOG_LEVEL=INFO
+
+# 日志文件路径
+LOG_FILE=logs/git_analyzer.log
+
+
